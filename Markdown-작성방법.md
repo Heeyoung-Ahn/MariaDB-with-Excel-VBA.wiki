@@ -2,7 +2,52 @@
 * '#'의 갯수에 따라 h1, h2, h3
 * 현재 중간 목차는 '#'이 두 개인 h2
 ***
+## 목차
+* 순서가 있는 경우: 숫자 다음에 '.'을 찍으면 됨
+1. 첫 번째
+3. 두 번째: 번호를 3이라고 적어도 표시될 때는 2라고 나옴
+3. 세 번째: 스페이스를 두 개 이상 놓고 번호를 적으면 화면에는 로마 숫자 소문자로 표시됨
+* 순서가 없는 경우: '*', '두칸 띄고*', '네칸 띄고*'
+  * 이렇게
+    * 이렇게
+***
+## 인용
+* '>', '>>', '>  *'
+> 인용하면
+>> 이렇게
+>> * 이렇게
+***
 ## 수평선
 * 내용의 구분이 필요한 경우 사용: *** or --- or ___
+* 문단을 구분할 경우 문단과 문단 사이에 한 줄을 비우면 됨
+* 개행은 각 문장의 끝에 두 개의 스페이스를 넣고 엔터하면 됨
+* 이렇게  
+저렇게
 ***
-## 
+## 강조, 링크
+* '*'을 강조할 내용 앞뒤에 두면 기울여 쓰기: *기울여쓰기*
+* '**'을 강조할 내용 앞뒤에 두면 굵게 쓰기: **굵게쓰기**
+* [화면표시내용] (링크주소 "마우스오버시 표시내용")  
+[MariaDB 설치](https://github.com/Heeyoung-Ahn/Excel-VBA-MariaDB/wiki/%EC%9C%88%EB%8F%84%EC%9A%B010%EC%97%90-MariaDB-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0 "Windows10에 MariaDB 설치하는 방법")
+* <링크주소>  
+<https://github.com/Heeyoung-Ahn/Excel-VBA-MariaDB/wiki/%EC%9C%88%EB%8F%84%EC%9A%B010%EC%97%90-MariaDB-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0>
+***
+## 코드
+* 인라인 코드 블럭: 'back quote'로 감싸진 텍스트 `test`
+* 코드 첫 줄과 마지막 줄에 'back quote' 3개 입력, 첫 줄의 back quote 옆에 코드 타입을 입력 할수 있음  
+예) c, vba, sql
+~~~vba
+Sub test()
+  Msgbox "Hello", vbinformation
+End Sub
+~~~
+* 순서 없는 목차와 함께 사용하려면 아래처럼
+  <pre>Sub test()
+    Msgbox "Hello", vbinformation
+  End Sub</pre>
+* 코드를 숨겨뒀다가 자세히 보기 하면 나오게
+  <details><summary>자세히 보기</summary>
+  <pre>Sub test()
+    Msgbox "Hello", vbinformation
+  End Sub</pre>
+  </details>
