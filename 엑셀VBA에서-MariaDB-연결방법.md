@@ -1,4 +1,4 @@
-# Client(엑셀) ↔ ADO ↔ ODBC ↔ MariaDB
+# Client(Excel) ↔ ADO ↔ ODBC ↔ MariaDB
 > **ADO(ActiveX Data Object)**
 * DB에 접속하여 Data를 처리하는 역할 담당
 * ADO를 Excel VBA에서 사용하기 위해서는 VBA에 ADO Library를 추가해야 함
