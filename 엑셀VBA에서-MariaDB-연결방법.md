@@ -75,7 +75,9 @@ ErrHandler:
     ErrHandle ProcedureNM, tableNM, SQLScript, formNM, JobNM
     writeLog ProcedureNM, tableNM, SQLScript, 1, formNM, JobNM '//오류코드 1
 End Sub
-
+```
+* Database에 연결하여 SQL문을 실행하는 Code Sample
+```vba
 '-------------------------------------------------------------------------------------
 '  SQL문을 실행하고 실행결과 영향을 받은 레코드 수를 반환
 '    - executeSQL(프로시져명, 테이블명, SQL문, 폼이름(옵션), 잡이름(옵션))
@@ -95,7 +97,9 @@ ErrHandler:
     ErrHandle ProcedureNM, tableNM, SQLScript, formNM, JobNM
     writeLog ProcedureNM, tableNM, SQLScript, 1, formNM, JobNM '//오류코드 1
 End Function
-
+```
+* Database 및 Recordset 연결 해제 Code Sample
+```vba
 '--------------------------
 '  DB 및 RS 연결 해제
 '--------------------------
@@ -119,7 +123,9 @@ Sub disconnectALL()
         Set conn = Nothing
     On Error GoTo 0
 End Sub
-
+```
+* SQL문의 Where절에서 사용되는 검색어 Code Sample
+```vba
 '------------------------------------------------
 '  SQL 패턴매칭 검색어 처리('%검색어%')
 '------------------------------------------------
