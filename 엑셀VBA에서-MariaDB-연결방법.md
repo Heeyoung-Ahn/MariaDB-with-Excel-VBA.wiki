@@ -3,7 +3,7 @@
 * DB에 접속하여 Data를 처리하는 역할 담당
 * ADO를 Excel VBA에서 사용하기 위해서는 VBA에 ADO Library를 추가해야 함
   * Excel VBA Editor > 도구 > 참조 > Library 선택: Microsoft ActiveX data Objects 6.1
-  * 모든 Client에 설치할 필요 없음
+  * 모든 Client에 설치해야 함
 > **ODBC(Open Database Connectivity)**
 * RDBMS에 접근할 수 있도록 MS에서 개발한 표준규격
 * DB의 제조사졀로 만들어진 ODBC Driver를 모든 Client에 설치해야 함
