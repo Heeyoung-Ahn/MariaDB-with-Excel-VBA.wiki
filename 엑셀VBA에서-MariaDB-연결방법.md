@@ -102,3 +102,6 @@ Sub disconnectALL()
     On Error GoTo 0
 End Sub
 ```
+***
+# 참조
+* <https://xlworks.net/category/tutorials/tut_database/>
