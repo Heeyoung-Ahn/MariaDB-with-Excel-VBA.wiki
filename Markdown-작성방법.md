@@ -52,8 +52,19 @@ End Sub
   End Sub</pre>
   </details>
 ***
-## 이미지 삽입
+## 이미지 삽입1
+> 참조: <https://worthpreading.tistory.com/83>
 * Issues 탭에서 New issue 만들고
 * 페이지에 업로드할 사진을 drag & drop
 * 링크가 생성되면 복사해서 원하는 페이지에 붙여넣기
 * Issue는 저장하지 않고 닫으면 됨
+***
+## 이미지 삽입2
+> 참조1: <https://zeddios.tistory.com/34>  
+> 참조2: <https://steemit.com/kr/@mishana/markdown>
+* 깃 폴더에 'image' 폴더 생성
+
+***
+## 표작성
+> 참조: <https://steemit.com/kr/@antares007/-201787t14245290z>
+
