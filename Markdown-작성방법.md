@@ -66,12 +66,23 @@ End Sub
 * commit to master
 * 문법: `![Alt text](/path/to/img.jpg "Optional title")`  
 ![ADO Object Model](https://github.com/Heeyoung-Ahn/Excel_VBA-MariaDB/blob/master/image/ado_object_model.png)
+* 이미지에 링크할 경우: `[![Alt text](/path/to/img.jpg)](링크주소)`
 ***
 ## 표작성
 > 참조: <https://steemit.com/kr/@antares007/-201787t14245290z>
+* 헤더행(첫번째 행) 구분: 3개 이상의 `-`(hyphen/dash) 사용
+* 컬럼 구분: `|` 사용
+예) 코드 `|---|---|---|`
+
+|Header1  |Header2   |Header3  |
+|:--------|:--------:|--------:|
+|row1     |data1     |data2    |
 ***
 ## 전체참조
-* https://gist.github.com/ihoneymon/652be052a0727ad59601#this-is-a-h2  
-* https://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/
+* <https://gist.github.com/ihoneymon/652be052a0727ad59601#this-is-a-h2>
+* <https://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/>
+* <https://heropy.blog/2017/09/30/markdown/>  
 
-
+| Header One | Header Two | Header Three | Header Four |
+| ---------- | :--------- | :----------: | ----------: |
+| Default | Left | Center | Right |
