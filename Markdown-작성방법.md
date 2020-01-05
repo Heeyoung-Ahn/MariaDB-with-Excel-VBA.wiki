@@ -45,7 +45,7 @@ End Sub
   <pre>Sub test()
     Msgbox "Hello", vbinformation
   End Sub</pre>
-* 코드를 숨겨뒀다가 자세히 보기 하면 나오게
+* 코드를 숨겨뒀다가 자세히 보기 하면 나오게 `<details><summary>화면표시내용</summary>숨겨질내용</details>`
   <details><summary>자세히 보기</summary>
   <pre>Sub test()
     Msgbox "Hello", vbinformation
@@ -60,11 +60,18 @@ End Sub
 * Issue는 저장하지 않고 닫으면 됨
 ***
 ## 이미지 삽입2
-> 참조1: <https://zeddios.tistory.com/34>  
-> 참조2: <https://steemit.com/kr/@mishana/markdown>
-* 깃 폴더에 'image' 폴더 생성
-
+> 참조: <https://steemit.com/kr/@mishana/markdown>
+* 윈도우 깃 폴더에 'image' 폴더 생성
+* 깃에서 사용할 그림 파일 넣기
+* commit to master
+* 문법: `![Alt text](/path/to/img.jpg "Optional title")`  
+![ADO Object Model](https://github.com/Heeyoung-Ahn/Excel_VBA-MariaDB/blob/master/image/ado_object_model.png)
 ***
 ## 표작성
 > 참조: <https://steemit.com/kr/@antares007/-201787t14245290z>
+***
+## 전체참조
+* https://gist.github.com/ihoneymon/652be052a0727ad59601#this-is-a-h2  
+* https://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/
+
 
