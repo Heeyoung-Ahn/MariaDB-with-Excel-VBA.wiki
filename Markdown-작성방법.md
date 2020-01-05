@@ -70,19 +70,19 @@ End Sub
 ***
 ## 표작성
 > 참조: <https://steemit.com/kr/@antares007/-201787t14245290z>
+* 문단구분 후 작성: 위 문단 다음에 한줄 비우고 표 작성
 * 헤더행(첫번째 행) 구분: 3개 이상의 `-`(hyphen/dash) 사용
-* 컬럼 구분: `|` 사용
-예) 코드 `|---|---|---|`
+* 컬럼 구분: `|` 사용 예) `|---|---|---|`
+* 정렬 예) `|:--------|:--------:|--------:|`
+* 표 작성 예
 
 |Header1  |Header2   |Header3  |
 |:--------|:--------:|--------:|
 |row1     |data1     |data2    |
 ***
 ## 전체참조
+* <https://github.com/fletcher/MultiMarkdown/blob/master/Documentation/MultiMarkdown%20User%27s%20Guide.md>
 * <https://gist.github.com/ihoneymon/652be052a0727ad59601#this-is-a-h2>
 * <https://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/>
 * <https://heropy.blog/2017/09/30/markdown/>  
 
-| Header One | Header Two | Header Three | Header Four |
-| ---------- | :--------- | :----------: | ----------: |
-| Default | Left | Center | Right |
