@@ -1,4 +1,4 @@
-# Client(Excel) ↔ ADO ↔ ODBC ↔ MariaDB
+## Client(Excel) ↔ ADO ↔ ODBC ↔ MariaDB
 > **ADO(ActiveX Data Object)**
 * DB에 접속하여 Data를 처리하는 역할 담당
 * ADO를 Excel VBA에서 사용하기 위해서는 VBA에 ADO Library를 추가해야 함
@@ -9,7 +9,7 @@
 * DB의 제조사별로 만들어진 ODBC Driver를 모든 Client에 설치해야 함
   * [MariaDB ODBC Driver 다운로드](https://downloads.mariadb.org/connector-odbc/)  
 ***
-# Excel에서 Database에 연결하는 방법
+## Excel에서 Database에 연결하는 방법
 > **ODBC - DSN 이용**
 * DSN(Data Source Name): DB 연결에 필요한 정보를 담고 있는 것
 * 제어판 > 관리도구 > ODBC데이터원본(64비트)
@@ -103,5 +103,5 @@ Sub disconnectALL()
 End Sub
 ```
 ***
-# 참조
+## 참조
 * <https://xlworks.net/category/tutorials/tut_database/>
