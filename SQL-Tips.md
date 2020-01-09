@@ -68,3 +68,7 @@ WITH RECURSIVE query_month AS (
 )
 SELECT q_month FROM query_month;
 ~~~
+> **Variable**
+~~~sql
+SET @a = (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
+~~~
