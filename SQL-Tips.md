@@ -70,17 +70,17 @@ END WHILE;
 BEGIN
 	DECLARE i INT DEFAULT 1;	
 	CREATE OR REPLACE TABLE v1 (a INT, b INT);	
-	WHILE i < 5
+	WHILE i <= 5
 	DO
-		SET i = i + 1;
 		BEGIN
 			DECLARE j INT DEFAULT 1;
-			WHILE j < 10
+			WHILE j <= 10
 			DO
-				SET j = j + 1;
 				INSERT INTO v1 VALUES(i, j);
+				SET j = j + 1;
 			END WHILE;
 		END;
+		SET i = i + 1;
 	END WHILE;
 END
 ~~~
