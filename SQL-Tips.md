@@ -75,3 +75,16 @@ SET @a = (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporatio
 > **DB가 느려질면**  
 * DB서버에서 실행중인 프로세스 확인: `SHOW FULL processlist`
 * Command Prompt에서 `netstat -an | findstr Host에 찍힌 문제가 되는 연결의 문자열`
+> **Next Record, Previous Record**
+~~~sql
+SELECT * 
+    FROM co_account.corporations 
+    WHERE corporation_id = (SELECT MIN(corporation_id) 
+                            FROM co_account.corporations 
+                            WHERE corporation_id > 4 AND suspended = 0)
+SELECT * 
+    FROM co_account.corporations 
+    WHERE corporation_id = (SELECT MAX(corporation_id)
+                            FROM co_account.corporations 
+                            WHERE corporation_id < 4 AND suspended = 0)
+~~~
