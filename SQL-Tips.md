@@ -113,14 +113,5 @@ CREATE OR REPLACE EVENT make_refer_month
 	ENABLE
 	COMMENT '조회월 자료 생성'
 	DO
-		DELETE FROM account_report.refer_month;
-		INSERT INTO account_report.refer_month
-		WITH RECURSIVE query_month AS(
-			SELECT '2019-01-31' AS q_month
-			UNION ALL
-			SELECT LAST_DAY(q_month + INTERVAL 1 MONTH)
-				FROM query_month
-				WHERE q_month < LAST_DAY(CURRENT_DATE - INTERVAL 1 MONTH)
-		)
-		SELECT q_month FROM query_month;
+		CALL account_report.s_update_refer_month;
 ~~~
