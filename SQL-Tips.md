@@ -33,3 +33,31 @@ SELECT	a.slip_no,
 	GROUP BY a.slip_no
 	ORDER BY a.slip_no;
 ~~~
+
+> **LOOP**
+* INSERT
+~~~SQL
+CREATE OR REPLACE TABLE t3 (id INT AUTO_INCREMENT, a INT, PRIMARY KEY (id));
+
+DELIMITER //
+
+FOR i IN 1..20
+DO
+	INSERT INTO t3(a) VALUES(i);
+END FOR;
+//
+
+DELIMITER ;
+~~~
+* UPDATE
+~~~SQL
+DELIMITER //
+
+FOR i IN 1..20
+DO
+ 	UPDATE t3 SET a = i *2 WHERE id = i;
+END FOR;
+//
+
+DELIMITER ;
+~~~
