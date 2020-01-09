@@ -58,6 +58,7 @@ DELIMITER ;
 ~~~
 > **CTE Recursive**
 ~~~sql
+-- 특정일(2019-01-31)부터 전월말까지 조회월을 목록으로 구성
 WITH RECURSIVE query_month AS (
 	SELECT '2019-01-31' AS q_month
 	UNION ALL
