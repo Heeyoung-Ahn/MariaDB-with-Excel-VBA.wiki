@@ -88,3 +88,19 @@ SELECT *
                             FROM co_account.corporations 
                             WHERE corporation_id < 4 AND suspended = 0)
 ~~~
+> **EVENT SCHEDULER**
+* `SET GLOBAL event_scheduler = ON;`
+* `SHOW VARIABLES LIKE 'event%'; -- 이벤트 변수 확인`
+* `SELECT * FROM information_schema.EVENTS; -- 이벤트 목록 확인`
+* my.ini의 [mysqld]에도 event_scheduler = ON 추가해야 함
+  * 옵션을 쿼리로 변경해도 서버가 재시작되면 기본 설정인 off로 변경되기 때문
+~~~sql
+CREATE EVENT IF NOT EXISTS set_today_to_refer_date
+	ON SCHEDULE
+	    EVERY 1 DAY STARTS '2019-11-28 00:00:01'
+	ON COMPLETION PRESERVE
+	ENABLE
+	COMMENT '전표조회기준일의 마지막날을 오늘로 업데이트'
+	DO 
+            CALL financial_db.s_update_slip_refer_date()
+        END
