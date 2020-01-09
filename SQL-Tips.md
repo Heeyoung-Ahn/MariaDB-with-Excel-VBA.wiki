@@ -35,7 +35,7 @@ SELECT	a.slip_no,
 ~~~
 
 > **LOOP**
-* INSERT
+* FOR문
 ~~~SQL
 CREATE OR REPLACE TABLE t3 (id INT AUTO_INCREMENT, a INT, PRIMARY KEY (id));
 DELIMITER //
@@ -46,6 +46,16 @@ END FOR;
 //
 DELIMITER ;
 ~~~
+~~~SQL
+DELIMITER //
+FOR i IN 1..20
+DO
+ 	UPDATE t3 SET a = i * 2 WHERE id = i;
+END FOR;
+//
+DELIMITER ;
+~~~
+* WHILE문
 ~~~sql
 DECLARE V1 INT DEFAULT 5;
 CREATE OR REPLACE TABLE t1 (a INT);
@@ -55,15 +65,24 @@ DO
 	INSERT INTO t1 VALUES (V1);
 END WHILE;
 ~~~
-* UPDATE
-~~~SQL
-DELIMITER //
-FOR i IN 1..20
-DO
- 	UPDATE t3 SET a = i *2 WHERE id = i;
-END FOR;
-//
-DELIMITER ;
+* 중첩 WHILE문
+~~~sql
+BEGIN
+	DECLARE i INT DEFAULT 1;	
+	CREATE OR REPLACE TABLE v1 (a INT, b INT);	
+	WHILE i < 5
+	DO
+		SET i = i + 1;
+		BEGIN
+			DECLARE j INT DEFAULT 1;
+			WHILE j < 10
+			DO
+				SET j = j + 1;
+				INSERT INTO v1 VALUES(i, j);
+			END WHILE;
+		END;
+	END WHILE;
+END
 ~~~
 > **CTE Recursive**
 ~~~sql
