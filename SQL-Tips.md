@@ -102,5 +102,5 @@ CREATE EVENT IF NOT EXISTS set_today_to_refer_date
 	ENABLE
 	COMMENT '전표조회기준일의 마지막날을 오늘로 업데이트'
 	DO 
-            CALL financial_db.s_update_slip_refer_date()
+            CALL financial_db.s_update_slip_refer_date();
         END
