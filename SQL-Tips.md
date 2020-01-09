@@ -103,3 +103,24 @@ CREATE EVENT IF NOT EXISTS set_today_to_refer_date
 	COMMENT '전표조회기준일의 마지막날을 오늘로 업데이트'
 	DO 
             CALL financial_db.s_update_slip_refer_date();
+~~~
+~~~sql
+CREATE OR REPLACE EVENT make_refer_month
+	ON SCHEDULE
+		EVERY 1 MONTH
+		STARTS '2020-01-01 00:10:00'
+	ON COMPLETION PRESERVE
+	ENABLE
+	COMMENT '조회월 자료 생성'
+	DO
+		DELETE FROM account_report.refer_month;
+		INSERT INTO account_report.refer_month
+		WITH RECURSIVE query_month AS(
+			SELECT '2019-01-31' AS q_month
+			UNION ALL
+			SELECT LAST_DAY(q_month + INTERVAL 1 MONTH)
+				FROM query_month
+				WHERE q_month < LAST_DAY(CURRENT_DATE - INTERVAL 1 MONTH)
+		)
+		SELECT q_month FROM query_month;
+~~~
