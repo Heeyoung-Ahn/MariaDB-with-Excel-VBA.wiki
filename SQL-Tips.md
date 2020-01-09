@@ -72,3 +72,6 @@ SELECT q_month FROM query_month;
 ~~~sql
 SET @a = (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
 ~~~
+> **DB가 느려질면**  
+* DB서버에서 실행중인 프로세스 확인: `SHOW FULL processlist`
+* Command Prompt에서 `netstat -an | findstr Host에 찍힌 문제가 되는 연결의 문자열`
