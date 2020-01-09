@@ -38,26 +38,32 @@ SELECT	a.slip_no,
 * INSERT
 ~~~SQL
 CREATE OR REPLACE TABLE t3 (id INT AUTO_INCREMENT, a INT, PRIMARY KEY (id));
-
 DELIMITER //
-
 FOR i IN 1..20
 DO
 	INSERT INTO t3(a) VALUES(i);
 END FOR;
 //
-
 DELIMITER ;
 ~~~
 * UPDATE
 ~~~SQL
 DELIMITER //
-
 FOR i IN 1..20
 DO
  	UPDATE t3 SET a = i *2 WHERE id = i;
 END FOR;
 //
-
 DELIMITER ;
+~~~
+> **CTE Recursive**
+~~~sql
+WITH RECURSIVE query_month AS (
+	SELECT '2019-01-31' AS q_month
+	UNION ALL
+	SELECT LAST_DAY(q_month + INTERVAL 1 MONTH)
+		FROM query_month
+		WHERE q_month < LAST_DAY(CURRENT_DATE - INTERVAL 1 MONTH)
+)
+SELECT q_month FROM query_month;
 ~~~
