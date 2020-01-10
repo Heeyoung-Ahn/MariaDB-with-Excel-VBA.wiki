@@ -12,6 +12,11 @@ UPDATE currencies_monthly a
 	SET a.fx_rate_krw = b.fx_rate_krw, a.fx_rate_usd=b.fx_rate_usd
 	WHERE a.refer_dt = '2019-01-31'
 ~~~
+> **INSERT ON DUPLICATE KEY UPDATE**
+* INSERT ... ON DUPLICATE KEY UPDATE is a MariaDB/MySQL extension to the INSERT statement that, if it finds a duplicate unique or primary key, will instead perform an UPDATE.
+~~~sql
+INSERT INTO ins_duplicate VALUES (4,'Gorilla') ON DUPLICATE KEY UPDATE animal='Gorilla';
+~~~
 > **GROUP_CONCAT**
 ~~~sql
 SELECT	a.slip_no,
