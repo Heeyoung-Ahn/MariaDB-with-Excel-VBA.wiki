@@ -148,3 +148,19 @@ CREATE OR REPLACE EVENT make_refer_month
 	DO
 		CALL account_report.s_update_refer_month;
 ~~~
+> **Date_Format**
+* 문법: `DATE_FORMAT(date, format[, locale])`
+* 옵션 참조: <https://mariadb.com/kb/en/date_format/>
+~~~sql
+SELECT DATE_FORMAT(CURDATE(), '%Y'); -- 문자형으로 변경됨: 2020
+SELECT DATE_FORMAT(CURDATE(), '%Y') - 1; -- 숫자로 표시됨: 2,019
+SELECT CAST(DATE_FORMAT(CURDATE(), '%Y') AS INT); -- 숫자로 변경됨: 2,020
+~~~
+> **SRT_TO_DATE**
+* DATE_FORMAT의 반대
+* 문법: `STR_TO_DATE(str,format)`
+* 옵션참조: <https://mariadb.com/kb/en/str_to_date/>
+~~~sql
+SELECT STR_TO_DATE('20200111', '%Y%m%d'); -- 2020-01-11
+SELECT STR_TO_DATE('20200111', '%Y%m%d %T'); -- 2020-01-11 00:00:00
+~~~
