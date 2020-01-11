@@ -221,3 +221,53 @@ LEAD (expr[, offset]) OVER (
 )
 ~~~
 * 참조: <https://mariadb.com/kb/en/lag/>
+> **Moving Average**
+* `ROWS BETWEEN N PRECEDING(FOLLOWING) AND N PRECEDING(FOLLOWING)`
+~~~SQL
+WITH t AS (
+    SELECT '201201' yyyymm, 100 amt FROM dual
+    UNION ALL SELECT '201202', 200 FROM dual
+    UNION ALL SELECT '201203', 300 FROM dual
+    UNION ALL SELECT '201204', 400 FROM dual
+    UNION ALL SELECT '201205', 500 FROM dual
+    UNION ALL SELECT '201206', 600 FROM dual
+    UNION ALL SELECT '201207', 700 FROM dual
+    UNION ALL SELECT '201208', 800 FROM dual
+    UNION ALL SELECT '201209', 900 FROM dual
+    UNION ALL SELECT '201210', 100 FROM dual
+    UNION ALL SELECT '201211', 200 FROM dual
+    UNION ALL SELECT '201212', 300 FROM DUAL
+    ORDER BY yyyymm
+    )
+SELECT 	yyyymm,
+	amt,
+        (SUM(amt) OVER(ORDER BY yyyymm ROWS BETWEEN 3 PRECEDING AND 1 PRECEDING)) AS amt_pre3,
+        (SUM(amt) OVER(ORDER BY yyyymm ROWS BETWEEN 1 FOLLOWING AND 3 FOLLOWING)) AS amt_fol3
+  FROM t
+;
+~~~
+* 참조
+  * <https://mariadb.com/kb/en/window-frames/>
+  * <https://mariadb.com/kb/en/window-functions/>
+  * <https://mariadb.com/kb/en/window-functions-overview/>
+~~~sql
+WITH cte_test AS (
+    SELECT 'Chun' name, 'SQL' test, 75 score FROM DUAL
+    UNION ALL SELECT 'Chun', 'Tuning', 73 FROM DUAL
+    UNION ALL SELECT 'Esben', 'SQL', 43 FROM DUAL
+    UNION ALL SELECT 'Esben', 'Tuning', 31 FROM DUAL
+    UNION ALL SELECT 'Kaolin', 'SQL', 56 FROM DUAL
+    UNION ALL SELECT 'Kaolin', 'Tuning', 88 FROM DUAL
+    UNION ALL SELECT 'Tatiana', 'SQL', 87
+    ORDER BY name
+    )
+SELECT  NAME, 
+        test, 
+        score, 
+        SUM(a.score) OVER (ORDER BY a.score RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS total_score 
+  FROM cte_test a;
+~~~
+* `RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`
+* `RANGE BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING`
+* `ROWS BETWEEN 1 PRECEDING AND CURRENT ROW`
+* `ROWS BETWEEN 2 PRECEDING AND CURRENT ROW -- 최근 3개월`
