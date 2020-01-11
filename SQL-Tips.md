@@ -205,3 +205,19 @@ SELECT
 FROM student ORDER BY course, mark DESC;
 ~~~
 * 참조: <https://mariadb.com/kb/en/rank/>
+> **LAG, LEAD**
+* LAG 문법
+~~~SQL
+LAG (expr[, offset]) OVER ( 
+  [ PARTITION BY partition_expression ] 
+  < ORDER BY order_list >
+)
+~~~
+* LEAD 문법
+~~~SQL
+LEAD (expr[, offset]) OVER ( 
+  [ PARTITION BY partition_expression ] 
+  [ ORDER BY order_list ]
+)
+~~~
+* 참조: <https://mariadb.com/kb/en/lag/>
