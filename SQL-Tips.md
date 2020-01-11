@@ -89,6 +89,7 @@ BEGIN
 	END WHILE;
 END
 ~~~
+* 참조: [MariaDB 반복문](http://blog.naver.com/PostView.nhn?blogId=sensate1024&logNo=220309892548&categoryNo=75&parentCategoryNo=0&viewDate=&currentPage=2&postListTopCurrentPage=1&from=search&userTopListOpen=true&userTopListCount=5&userTopListManageOpen=false&userTopListCurrentPage=2)
 > **CTE Recursive**
 ~~~sql
 -- 특정일(2019-01-31)부터 전월말까지 조회월을 목록으로 구성
