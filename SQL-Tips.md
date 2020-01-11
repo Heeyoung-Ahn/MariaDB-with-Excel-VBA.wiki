@@ -157,7 +157,7 @@ SELECT DATE_FORMAT(CURDATE(), '%Y'); -- 문자형으로 변경됨: 2020
 SELECT DATE_FORMAT(CURDATE(), '%Y') - 1; -- 숫자로 표시됨: 2,019
 SELECT CAST(DATE_FORMAT(CURDATE(), '%Y') AS INT); -- 숫자로 변경됨: 2,020
 ~~~
-> **SRT_TO_DATE**
+> **STR_TO_DATE**
 * DATE_FORMAT의 반대
 * 문법: `STR_TO_DATE(str,format)`
 * 옵션참조: <https://mariadb.com/kb/en/str_to_date/>
@@ -165,3 +165,43 @@ SELECT CAST(DATE_FORMAT(CURDATE(), '%Y') AS INT); -- 숫자로 변경됨: 2,020
 SELECT STR_TO_DATE('20200111', '%Y%m%d'); -- 2020-01-11
 SELECT STR_TO_DATE('20200111', '%Y%m%d %T'); -- 2020-01-11 00:00:00
 ~~~
+> **ROW(), DENSE_ROW(), ROW_NUMBER()**
+* ROW() 문법
+~~~SQL
+RANK() OVER (
+  [ PARTITION BY partition_expression ]
+  [ ORDER BY order_list ]
+) 
+~~~
+* DENSE_ROW() 문법
+~~~SQL
+DENSE_RANK() OVER (
+  [ PARTITION BY partition_expression ]
+  [ ORDER BY order_list ]
+) 
+~~~
+* ROW_NUMBER() 문법
+~~~SQL
+ROW_NUMBER() OVER (
+  [ PARTITION BY partition_expression ]
+  [ ORDER BY order_list ]
+) 
+~~~
+* 예
+~~~SQL
+CREATE TABLE student(course VARCHAR(10), mark int, name varchar(10));
+INSERT INTO student VALUES 
+  ('Maths', 60, 'Thulile'),
+  ('Maths', 60, 'Pritha'),
+  ('Maths', 70, 'Voitto'),
+  ('Maths', 55, 'Chun'),
+  ('Biology', 60, 'Bilal'),
+  ('Biology', 70, 'Roger');
+SELECT 
+  RANK() OVER (PARTITION BY course ORDER BY mark DESC) AS rank, 
+  DENSE_RANK() OVER (PARTITION BY course ORDER BY mark DESC) AS dense_rank, 
+  ROW_NUMBER() OVER (PARTITION BY course ORDER BY mark DESC) AS row_num, 
+  course, mark, name 
+FROM student ORDER BY course, mark DESC;
+~~~
+* 참조: <https://mariadb.com/kb/en/rank/>
