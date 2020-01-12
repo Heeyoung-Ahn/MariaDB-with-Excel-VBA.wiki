@@ -28,8 +28,8 @@
 ## HeidiSQL 실행
 * MairaDB 설치 시 함께 설치되는 DB 접속 도구
 * Preferences 설정
-  * General - GUI 폰트: 나눔고딕 9pt
-  * SQL - Editor font: Consolas 9pt
+  * General - GUI 폰트: 나눔고딕 8pt
+  * SQL - Editor font: Courier New 8pt
 ***
 ## 참조
 * <https://github.com/yona-projects/yona/wiki/MariaDB-%EC%84%A4%EC%B9%98-(Windows)>
