@@ -271,3 +271,16 @@ SELECT  NAME,
 * `RANGE BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING`
 * `ROWS BETWEEN 1 PRECEDING AND CURRENT ROW`
 * `ROWS BETWEEN 2 PRECEDING AND CURRENT ROW -- 최근 3개월`
+> **DATETIME 형식 자료 조회**
+* 로그 데이터 검색 등
+~~~SQL
+SET @start_dt = '2020-01-17'; -- 조회 시작일
+SET @end_dt = '2020-01-17'; -- 조회 종료일
+
+SELECT * FROM v_logs a 
+    WHERE a.time_stamp >= CONVERT(@start_dt, DATETIME) AND
+          a.time_stamp < CONVERT(DATE_ADD(@end_dt, INTERVAL 1 DAY), DATETIME);
+          
+SELECT CONVERT(@start_dt, DATETIME); -- 조회 시작일
+SELECT CONVERT(DATE_ADD(@end_dt, INTERVAL 1 DAY), DATETIME); -- 조회 종료일
+~~~
