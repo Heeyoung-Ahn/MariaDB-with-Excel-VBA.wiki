@@ -135,8 +135,13 @@ CREATE EVENT IF NOT EXISTS set_today_to_refer_date
 	ON COMPLETION PRESERVE
 	ENABLE
 	COMMENT '전표조회기준일의 마지막날을 오늘로 업데이트'
-	DO 
-            CALL financial_db.s_update_slip_refer_date();
+	DO BEGIN
+        -- 법인의 월별 총계정 원장 데이터 구성
+        -- 법인의 연별 총계정 원장 데이터 구성
+        -- 총계정원장의 기간은 2019년 1월 부터 현재까지
+        CALL account_report.s_dw_general_ledger_corporation_monthly(3);
+        CALL account_report.s_dw_general_ledger_corporation_yearly;
+END
 ~~~
 ~~~sql
 CREATE OR REPLACE EVENT make_refer_month
