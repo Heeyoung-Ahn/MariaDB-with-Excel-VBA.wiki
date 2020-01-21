@@ -102,7 +102,12 @@ WITH RECURSIVE query_month AS (
 )
 SELECT q_month FROM query_month;
 ~~~
-> **Variable**
+> **Variables**
+* 변수선언: DECLARE
+~~~sql
+DECLARE start_dt DATE DEFAULT '2020-01-21';
+~~~
+* 변수조작: SET
 ~~~sql
 SET @a = (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
 ~~~
