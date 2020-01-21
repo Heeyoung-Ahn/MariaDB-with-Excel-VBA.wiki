@@ -32,6 +32,7 @@
   * SQL - Editor font: Courier New 9pt
 ***
 ### 참조자료
+* <https://mariadb.com/kb/en/installing-mariadb-msi-packages-on-windows/>
 * <https://github.com/yona-projects/yona/wiki/MariaDB-%EC%84%A4%EC%B9%98-(Windows)>
 * <https://www.thewordcracker.com/miscellaneous/%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-heidisql-%EC%82%AC%EC%9A%A9%EB%B2%95-db-%EB%82%B4%EB%B3%B4%EB%82%B4%EA%B8%B0-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0/>
 * <https://dora-guide.com/mariadb-install/>
