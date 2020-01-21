@@ -111,6 +111,18 @@ DECLARE start_dt DATE DEFAULT '2020-01-21';
 ~~~sql
 SET @a = (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
 ~~~
+~~~sql
+CREATE PROCEDURE t( )
+BEGIN
+   DECLARE x TINYINT UNSIGNED DEFAULT 1;
+   BEGIN
+      DECLARE x CHAR(2) DEFAULT '02';
+       DECLARE y TINYINT UNSIGNED DEFAULT 10;
+       SELECT x, y;
+   END;
+   SELECT x;
+END;
+~~~
 > **DB가 느려질면**  
 * DB서버에서 실행중인 프로세스 확인: `SHOW FULL processlist`
 * Command Prompt에서 `netstat -an | findstr Host에 찍힌 문제가 되는 연결의 문자열`
