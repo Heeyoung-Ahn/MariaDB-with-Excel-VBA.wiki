@@ -126,6 +126,9 @@ END;
 > **DB가 느려질면**  
 * DB서버에서 실행중인 프로세스 확인: `SHOW FULL processlist`
 * Command Prompt에서 `netstat -an | findstr Host에 찍힌 문제가 되는 연결의 문자열`
+* 그래도 안되면 서버 재시작
+  * 시작 > services.msc 입력 후 엔터
+  * 설치 시 설정한 윈도우 서비스명 (기본 MySQL) 을 찾아 '다시시작'
 > **Next Record, Previous Record**
 ~~~sql
 SELECT * 
