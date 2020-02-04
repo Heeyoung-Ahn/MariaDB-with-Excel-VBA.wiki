@@ -1,9 +1,9 @@
 * 배열형 반복
 ~~~sql
 BEGIN
-  DECLARE var VARCHAR(30) DEFAULT 'hi,hello,good';
-  DECLARE element VARCHAR(30);
-  CREATE OR REPLACE TABLE t1 (a VARCHAR(200));
+  DECLARE var VARCHAR(100) DEFAULT '31,35,40,37';
+  DECLARE element int;
+  CREATE OR REPLACE TABLE t1 (a int);
 
   WHILE var <> '' DO
     SET element = SUBSTRING_INDEX(var, ',', 1);
