@@ -13,4 +13,4 @@
 ### 엑셀 작업
 * 추가기능 만들기
   * 리본 메뉴 기획
-  * 리본 메뉴 UI 작업: XML
+  * 리본 메뉴 UI 작업: [추가기능관리 매뉴얼](https://github.com/Heeyoung-Ahn/Excel_VBA/wiki/%EC%B6%94%EA%B0%80%EA%B8%B0%EB%8A%A5-%EA%B4%80%EB%A6%AC-%EB%A7%A4%EB%89%B4%EC%96%BC)
