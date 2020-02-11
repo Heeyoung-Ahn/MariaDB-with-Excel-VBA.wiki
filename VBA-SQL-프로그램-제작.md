@@ -5,10 +5,16 @@
   * 비밀번호는 나중에 까먹지 않게 개발 노트에 따로 기록
   * 부여할 권한: execute, select, show view, delete, insert, update, lock tables
 * 테이블 만들기
+  * 테이블 설계도 스케치
   * 테이블 설계도에 맞게 테이블 제작
   * 기본키 설정 및 Default값에 Auto_Increment 설정
 * 뷰 만들기
   * 역정규화 뷰 만들기 - VBA List 조회용
+* ERD 작성: DBeaver 프로그램 활용
+  * [DBeaver 프로그램 다운로드](https://dbeaver.io/download/)
+  * [MariaDB Connector/J 다운로드](https://mariadb.com/kb/en/about-mariadb-connector-j/)
+  * DBeaver 프로그램 설치
+  * MariaDB connector 설정
 ***
 ### 엑셀 작업
 * 추가기능 만들기
