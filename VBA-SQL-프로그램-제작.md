@@ -16,7 +16,19 @@
   * DBeaver 프로그램 설치
   * MariaDB connector 설정
 ***
-### 엑셀 작업
-* 추가기능 만들기
-  * 리본 메뉴 기획
-  * 리본 메뉴 UI 작업: [추가기능관리 매뉴얼](https://github.com/Heeyoung-Ahn/Excel_VBA/wiki/%EC%B6%94%EA%B0%80%EA%B8%B0%EB%8A%A5-%EA%B4%80%EB%A6%AC-%EB%A7%A4%EB%89%B4%EC%96%BC)
+### 추가기능 만들기
+* **리본메뉴 편집 프로그램 설치**
+  * [OfficeRibbonEditor442 다운로드](https://github.com/Heeyoung-Ahn/Excel_VBA/raw/master/files/OfficeRibbonEditor442.exe)
+  * OfficeRibbonEditor442 설치
+* **리본메뉴 UI 작성**
+  * Office Ribbon Editor 열기
+  * xlam(엑셀 추가기능 파일) drag & drop
+  * CustonUI Parts 하위의 RibbonX14 더블클릭하여 열기
+  * 편집
+    * Notepad++에서 XML로 언어 설정하여 편집
+    * imageMso는 MSO_image_Browser(2013).xlsm 파일에서 참조
+      * [MSO_image_Browser(2013).xlsm 파일 다운로드](https://github.com/Heeyoung-Ahn/Excel_VBA/raw/master/files/MSO_Image_Browser(2013).xlsm)
+* **추가 기능에 있는 시트 보는 방법**
+  * VBA편집기에서 현재통합문서 IsAddin = False로 설정
+  * 시트 편집 완료 후에는 다시 True로 변경
+  * [추가기능관리 매뉴얼](https://github.com/Heeyoung-Ahn/Excel_VBA/wiki/%EC%B6%94%EA%B0%80%EA%B8%B0%EB%8A%A5-%EA%B4%80%EB%A6%AC-%EB%A7%A4%EB%89%B4%EC%96%BC)
