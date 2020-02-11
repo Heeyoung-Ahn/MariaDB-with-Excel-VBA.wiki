@@ -39,7 +39,7 @@
 ~~~vba
 Option Explicit
 
-Public Const Banner As String = "교회회계 시범운영 프로그램"
+Public Const Banner As String = "프로그램이름"
 Public Const ODBCDriver As String = "MariaDB ODBC 3.1 Driver"
 Public Const programv As String = "v20200205"
 Public conn As ADODB.Connection
