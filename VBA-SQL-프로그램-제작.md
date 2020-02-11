@@ -32,3 +32,24 @@
   * VBA편집기에서 현재통합문서 IsAddin = False로 설정
   * 시트 편집 완료 후에는 다시 True로 변경
   * [추가기능관리 매뉴얼](https://github.com/Heeyoung-Ahn/Excel_VBA/wiki/%EC%B6%94%EA%B0%80%EA%B8%B0%EB%8A%A5-%EA%B4%80%EB%A6%AC-%EB%A7%A4%EB%89%B4%EC%96%BC)
+***
+### VBA 코딩
+* Common Moule
+  * Project 수준의 변수 및 상수 설정
+  * 샘플
+~~~vba
+Option Explicit
+
+Public Const Banner As String = "교회회계 시범운영 프로그램"
+Public Const ODBCDriver As String = "MariaDB ODBC 3.1 Driver"
+Public Const programv As String = "v20200205"
+Public conn As ADODB.Connection
+Public rs As New ADODB.Recordset
+Public connIP As String, connDB As String, connUN As String, connPW As String '//Task DB 연결 정보
+Public user_id As Integer '사용자코드
+Public user_gb As String '사용자구분(SA, AM, MG, WP)
+Public user_nm As String '사용자이름
+Public checkLogin As Integer '로그인 여부 0: 로그인 안함, 1 = 로그인
+Public Const commonPW As String = "비밀번호" 'common DB 접속에 필요한 비밀번호
+Public cuCode As Integer, pjCode As Integer 'Project에서 공통으로 사용할 변수 설정
+~~~
