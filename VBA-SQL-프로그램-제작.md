@@ -34,7 +34,17 @@
   * [추가기능관리 매뉴얼](https://github.com/Heeyoung-Ahn/Excel_VBA/wiki/%EC%B6%94%EA%B0%80%EA%B8%B0%EB%8A%A5-%EA%B4%80%EB%A6%AC-%EB%A7%A4%EB%89%B4%EC%96%BC)
 ***
 ### VBA Common Module coding
-* **Project 수준의 변수 및 상수 설정**
-* **DB 관련 코드**
-* **VBA common code**
+* Project 수준의 변수 및 상수 설정
+* DB 관련 코드
+* VBA common code
   * [Sample 보기](https://github.com/Heeyoung-Ahn/Excel_VBA-MariaDB/blob/master/a_Common.bas)
+***
+### VBA Other Common Code
+* **Error Debugging Code**
+  * 에러 발생시 메시지 박스로 디버깅
+  * [Sample 보기](https://github.com/Heeyoung-Ahn/Excel_VBA-MariaDB/blob/master/a_ErrHandler.bas)
+* **Write Log Code**
+  * Error Log: CallToDB, ExecuteSQL 프로시저 실행 과정에서 에러 발생시 로그 기록
+  * Action Log: DB에 변경을 초래하는 경우 로그 기록(Insert, Delete, Update)
+  * [Sample 보기](https://github.com/Heeyoung-Ahn/Excel_VBA-MariaDB/blob/master/a_WriteLog.bas)
+ 
