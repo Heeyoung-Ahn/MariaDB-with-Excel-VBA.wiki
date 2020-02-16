@@ -5,6 +5,7 @@
 * 다운로드
 ***
 ## MariaDB 설치
+> [Official Documentation](https://mariadb.com/kb/en/installing-mariadb-msi-packages-on-windows/)
 * Modifi password for database user 'root' 체크 및 비밀번호 설정
 * Use UTF8 as default server’s character set 체크
 * Install as service 체크 → 서비스명 입력
