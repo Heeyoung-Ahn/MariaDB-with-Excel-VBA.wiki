@@ -5,7 +5,7 @@
 * 문법  
 `mysqldump -u계정명 -p비밀번호 백업대상데이터베이스명 > 저장할파일경로와 이름`
   * Stored Routine포함: `--routines`
-  * Event 포함 `--events`
+  * Event 포함: `--events`
 * Command Prompt 실행
 * MariaDB\bin으로 이동  
 `cd C:\Program Files\MariaDB 10.4\bin\`
