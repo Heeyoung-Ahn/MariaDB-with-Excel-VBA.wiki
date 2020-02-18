@@ -14,6 +14,19 @@
 * 특정 데이터베이스 백업(테이블만)  
 `mysqldump -uroot -p비밀번호 db_name > C:\newface\DB\backup\yyyymmdd.sql`
 ***
+### Restore
+* 문법  
+`mysql -u계정명 -p비밀번호 복구대상데이터베이스명 < 저장한파일경로와 이름`
+  * 저장한 파일에 있는 테이블과 동일한 이름의 복구대상 데이터베이스의 테이블은 초기화됨
+  * 저장한 파일에 없는 복구대상 데이터베이스의 테이블은 그대로 남아 있게 됨
+* Command Prompt 실행
+* MariaDB\bin으로 이동  
+`cd C:\Program Files\MariaDB 10.4\bin\`
+* 전체 데이터베이스 복구  
+`mysql -uroot -p비밀번호 > C:\newface\DB\backup\yyyymmdd.sql`  
+* 특정 데이터베이스 복구  
+`mysql -uroot -p비밀번호 db_name > C:\newface\DB\backup\yyyymmdd.sql`
+***
 ### 백업 자동화
 * bat파일 작성
 ~~~
@@ -35,16 +48,3 @@ echo Done!
   * 시작 시간
   * 프로그램 시작: bat파일 선택
 * 참조: <https://writingdeveloper.tistory.com/287>
-***
-### Restore
-* 문법  
-`mysql -u계정명 -p비밀번호 복구대상데이터베이스명 < 저장한파일경로와 이름`
-  * 저장한 파일에 있는 테이블과 동일한 이름의 복구대상 데이터베이스의 테이블은 초기화됨
-  * 저장한 파일에 없는 복구대상 데이터베이스의 테이블은 그대로 남아 있게 됨
-* Command Prompt 실행
-* MariaDB\bin으로 이동  
-`cd C:\Program Files\MariaDB 10.4\bin\`
-* 전체 데이터베이스 복구  
-`mysql -uroot -p비밀번호 > C:\newface\DB\backup\yyyymmdd.sql`  
-* 특정 데이터베이스 복구  
-`mysql -uroot -p비밀번호 db_name > C:\newface\DB\backup\yyyymmdd.sql`
