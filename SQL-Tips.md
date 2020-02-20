@@ -1,9 +1,3 @@
-> **TIMESTAMP 검색**
-~~~sql
-SELECT * FROM financial_db.slips a
-	WHERE a.time_stamp >= CONVERT('2019-11-17', DATETIME) AND
-	      a.time_stamp < CONVERT('2019-11-18', DATETIME);
-~~~
 > **Update Join**
 ~~~sql
 UPDATE currencies_monthly a 
@@ -238,4 +232,10 @@ SELECT * FROM v_logs a
           
 SELECT CONVERT(@start_dt, DATETIME); -- 조회 시작일
 SELECT CONVERT(DATE_ADD(@end_dt, INTERVAL 1 DAY), DATETIME); -- 조회 종료일
+~~~
+> **TIMESTAMP 검색**
+~~~sql
+SELECT * FROM financial_db.slips a
+	WHERE a.time_stamp >= CONVERT('2019-11-17', DATETIME) AND
+	      a.time_stamp < CONVERT('2019-11-18', DATETIME);
 ~~~
