@@ -28,6 +28,7 @@ SELECT q_month FROM query_month;
 * 참조1: <https://randa.tistory.com/entry/Part1Chapter-3Language-Fundamentals>
 * 참조2: <https://mariadb.com/kb/en/declare-variable/>
 * 참조3: <https://mariadb.com/kb/en/set/>
+* 참조4(사용자지정변수 @): <https://mariadb.com/kb/en/user-defined-variables/>
 * 변수선언: DECLARE  
   * 문법: `DECLARE variable_name [,variable_name...] datatype [DEFAULT value];`
 ~~~sql
