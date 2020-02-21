@@ -24,33 +24,7 @@ WITH RECURSIVE query_month AS (
 )
 SELECT q_month FROM query_month;
 ~~~
-> **Variables**
-* 참조1: <https://randa.tistory.com/entry/Part1Chapter-3Language-Fundamentals>
-* 참조2: <https://mariadb.com/kb/en/declare-variable/>
-* 참조3: <https://mariadb.com/kb/en/set/>
-* 참조4(사용자지정변수 @): <https://mariadb.com/kb/en/user-defined-variables/>
-* 변수선언: DECLARE  
-  * 문법: `DECLARE variable_name [,variable_name...] datatype [DEFAULT value];`
-~~~sql
-DECLARE start_dt DATE DEFAULT '2020-01-21';
-~~~
-* 변수조작: SET
-  * 문법: `SET variable_name = expression [, variable_name = expression …];`
-~~~sql
-SET @a = (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
-~~~
-~~~sql
-CREATE PROCEDURE t( )
-BEGIN
-   DECLARE x TINYINT UNSIGNED DEFAULT 1;
-   BEGIN
-      DECLARE x CHAR(2) DEFAULT '02';
-       DECLARE y TINYINT UNSIGNED DEFAULT 10;
-       SELECT x, y;
-   END;
-   SELECT x;
-END;
-~~~
+
 > **DB가 느려질면**  
 * DB서버에서 실행중인 프로세스 확인: `SHOW FULL processlist`
 * Command Prompt에서 `netstat -an | findstr Host에 찍힌 문제가 되는 연결의 문자열`  
