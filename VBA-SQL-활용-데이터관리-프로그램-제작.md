@@ -31,7 +31,7 @@
 * **추가 기능에 있는 시트 보는 방법**
   * VBA편집기에서 현재통합문서 IsAddin = False로 설정
   * 시트 편집 완료 후에는 다시 True로 변경
-  * [추가기능관리 매뉴얼](https://github.com/Heeyoung-Ahn/Excel_VBA/wiki/%EC%B6%94%EA%B0%80%EA%B8%B0%EB%8A%A5-%EA%B4%80%EB%A6%AC-%EB%A7%A4%EB%89%B4%EC%96%BC)
+  * [추가기능관리 매뉴얼](https://github.com/Heeyoung-Ahn/Excel_VBA/wiki/%EC%B6%94%EA%B0%80%EA%B8%B0%EB%8A%A5(%EB%A6%AC%EB%B3%B8%EB%A9%94%EB%89%B4-%EB%B0%A9%EC%8B%9D))
 ***
 ### VBA Common Module coding
 * Project 수준의 변수 및 상수 설정
