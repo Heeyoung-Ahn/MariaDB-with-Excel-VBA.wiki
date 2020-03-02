@@ -32,6 +32,31 @@
   * General - GUI 폰트: 나눔고딕 9pt
   * SQL - Editor font: Courier New 9pt
 ***
+## HeidiSQL 매뉴얼
+* Session 만들기
+  * 이름
+  * Hostname / IP: DB가 설치된 PC의 IP Address
+    > 참조: 127.0.0.1: localhost / 자기 컴퓨터 / roof back 접속 / 실제 IP 주소를 입력해도 됨  
+  * Preferences 설정
+    * General - GUI 폰트: 나눔고딕 9pt
+    * SQL - Editor font: Courier New 9pt
+* Official Documentation: <https://www.heidisql.com/help.php>
+* HeidiSQL은 Query로 해야 하는 DML, DDL, DCL을 GUI로 진행하게 해주는 Tool
+* 화면구성
+  * Database Tree: Database > Table, View, Stored Procedure, Event, Trigger
+  * Tab Screen: Host, Database, Table, Data, Query
+  * Side Menu: DB Column, SQL Function Guide, SQL Keywords Guide
+  * Main Screen: Table Columns, Data
+  * Query, Result return
+* Query Tab 단축키
+  * F9: 모든 쿼리 실행
+  * Ctrl + Shift + F9: 해당 쿼리만 실행
+  * Ctrl + F9: 블록 지정한 영역의 쿼리만 실행
+* Main Screen에 출력된 Data 엑셀로 이동: 해당 영역 클릭 > 마우스 오른쪽 > Export grid rows > 엑셀에서 Ctrl + v
+* 사용자 관리
+  * Tools > User Manager
+  * 일반 사용자에게 주어져야 하는 권한: Execute, Select, Delete, Update, Insert, Drop
+***
 ### 참조자료
 * <https://mariadb.com/kb/en/installing-mariadb-msi-packages-on-windows/>
 * <https://github.com/yona-projects/yona/wiki/MariaDB-%EC%84%A4%EC%B9%98-(Windows)>
