@@ -9,7 +9,7 @@
 * DB의 제조사별로 만들어진 ODBC Driver를 모든 Client에 설치해야 함
   * [MariaDB ODBC Driver 다운로드](https://downloads.mariadb.org/connector-odbc/)  
   * Windows Installers 선택
-  * PC에 설치되어 있는 Office 버전에 맞는 설치파일 다운로드
+  * PC에 설치되어 있는 Office 버전에 맞는 설치파일 다운로드(msi 확장자)
     * Office 버전 확인 방법: 파일 > 계정 > Excel 정보 클릭하여 확인
     * VBA 활용도를 높이려면 Office는 32bit로 설치되어 있는 것이 유리
 ***
