@@ -28,7 +28,7 @@
 `mysql -uroot -p비밀번호 db_name > C:\newface\DB\backup\yyyymmdd.sql`
 ***
 ### 백업 자동화
-* bat파일 작성
+* bat파일 작성: 인코딩은 ANSI로(한글 인식문제)
 ~~~
 @echo off
 
