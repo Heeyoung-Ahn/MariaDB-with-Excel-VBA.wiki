@@ -9,7 +9,7 @@ GROUP_CONCAT([DISTINCT] expr [,expr ...]
 ~~~
 * 사용예
 ~~~sql
-SELECT	a.slip_no, 1 AS slip_gb, a.corporation_id, a.corporation_nm, a.currency_id,	a.currency_un, a.offering_dt,
+SELECT	a.slip_no, 1 AS slip_gb, a.corporation_id, a.corporation_nm, a.currency_id, a.currency_un, a.offering_dt,
   CONCAT('[', DATE_FORMAT(a.offering_dt, '%Y-%m'), ' 정기입금] ', a.customer_nm, '\r\n', 
 	(SELECT GROUP_CONCAT(tr.account_nm, ' ', ROUND(tr.rs_amt, 2) ORDER BY tr.offering_sort_order SEPARATOR '\r\n')
 	 FROM financial_db.v_regular_income_tr_basic tr
