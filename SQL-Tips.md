@@ -1,11 +1,3 @@
-> **Update Join**
-~~~sql
-UPDATE currencies_monthly a 
-	INNER JOIN co_account.currencies b 
-		ON a.currency_id = b.currency_id AND a.refer_dt = b.refer_dt
-	SET a.fx_rate_krw = b.fx_rate_krw, a.fx_rate_usd=b.fx_rate_usd
-	WHERE a.refer_dt = '2019-01-31'
-~~~
 > **INSERT ON DUPLICATE KEY UPDATE**
 * INSERT ... ON DUPLICATE KEY UPDATE is a MariaDB/MySQL extension to the INSERT statement that, if it finds a duplicate unique or primary key, will instead perform an UPDATE.
 ~~~sql
