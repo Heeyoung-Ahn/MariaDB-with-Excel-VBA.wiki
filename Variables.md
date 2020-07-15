@@ -30,11 +30,20 @@ SELECT * FROM co_account.currencies WHERE currency_id = @a;
 /*지역변수 사용 시 DECLARE로 변수선언*/
 /*출력값이 동일한 함수의 경우 Deterministic옵션 사용*/
 DELIMITER //
-CREATE FUNCTION FortyTwo() RETURNS TINYINT DETERMINISTIC
+CREATE FUNCTION masking_name(a_name VARCHAR(128)) RETURNS VARCHAR(128) DETERMINISTIC
 BEGIN
-  DECLARE x TINYINT;
-  SET x = 42;
-  RETURN x;
+	DECLARE v_name VARCHAR(128);
+
+	SELECT CONCAT(SUBSTRING(a_name, 1, 1)
+	              , LPAD('*', CHAR_LENGTH(a_name) - 2, '*')
+	              , SUBSTRING(a_name, CHAR_LENGTH(a_name), CHAR_LENGTH(a_name)) 
+	             )
+	INTO v_name;
+
+	RETURN v_name;
 END //
 DELIMITER ;
+/*DELIMITER와 세미콜론 사이 한 칸 띄어 써야 함*/
+
+SELECT masking_name('안희영')
 ~~~
