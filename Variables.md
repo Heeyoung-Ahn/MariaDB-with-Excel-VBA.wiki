@@ -4,7 +4,7 @@
 * 참조3: <https://mariadb.com/kb/en/set/>
 * 참조4(사용자지정변수 @): <https://mariadb.com/kb/en/user-defined-variables/>
 ***
-> **변수선언: DECLARE**
+> **지역변수: DECLARE**
 * 문법: `DECLARE variable_name [,variable_name...] datatype [DEFAULT value];`
 ~~~sql
 DECLARE start_dt DATE DEFAULT '2020-01-21';
@@ -18,21 +18,23 @@ SET i=1;
 ~~~
 ***
 > **사용자 정의 변수**
-* 문법: `SET @변수명 = 값;`
+* 문법: `SET @변수명 = 값;` or `SELECT @변수명 := 값;
 ~~~sql
 SET @a = (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
+SELECT @a := (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
+SELECT * FROM co_account.currencies WHERE currency_id = @a;
 ~~~
 ***
 > **Example**
 ~~~sql
-CREATE PROCEDURE t( )
+/*지역변수 사용 시 DECLARE로 변수선언*/
+/*출력값이 동일한 함수의 경우 Deterministic옵션 사용*/
+DELIMITER //
+CREATE FUNCTION FortyTwo() RETURNS TINYINT DETERMINISTIC
 BEGIN
-   DECLARE x TINYINT UNSIGNED DEFAULT 1;
-   BEGIN
-      DECLARE x CHAR(2) DEFAULT '02';
-       DECLARE y TINYINT UNSIGNED DEFAULT 10;
-       SELECT x, y;
-   END;
-   SELECT x;
-END;
+  DECLARE x TINYINT;
+  SET x = 42;
+  RETURN x;
+END //
+DELIMITER ;
 ~~~
