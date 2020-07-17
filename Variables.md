@@ -18,7 +18,7 @@ SET i=1;
 ~~~
 ***
 > **사용자 정의 변수**
-* 문법: `SET @변수명 = 값;` or `SELECT @변수명 := 값;
+* 문법: `SET @변수명 = 값;` or `SELECT @변수명 := 값;`
 ~~~sql
 SET @a = (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
 SELECT @a := (SELECT a.currency_id FROM co_account.corporations a WHERE a.corporation_id = query_co_id);
