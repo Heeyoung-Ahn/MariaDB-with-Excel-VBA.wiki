@@ -10,7 +10,8 @@
 * MariaDB\bin으로 이동  
 `cd C:\Program Files\MariaDB 10.4\bin\`
 * 전체 데이터베이스 백업  
-`mysqldump --routines --events -uroot -p비밀번호 --all-databases > C:\newface\DB\backup\yyyymmdd.sql`
+`mysqldump --routines --events -uroot -p비밀번호 --all-databases > C:\newface\DB\backup\yyyymmdd.sql`  
+`mysqldump --routines --events -uroot -p --all-databases > D:\yyyymmdd.sql`
 * 특정 데이터베이스 백업(테이블만)  
 `mysqldump -uroot -p비밀번호 db_name > C:\newface\DB\backup\yyyymmdd.sql`
 * **중요!! 백업하려는 뷰에 오류가 있으면 오류가 발생된 뷰 앞까지만 백업이 실행됨**
