@@ -12,6 +12,8 @@
 * 전체 데이터베이스 백업  
 `mysqldump --routines --events -u root -p 비밀번호 --all-databases > C:\newface\DB\backup\yyyymmdd.sql`  
 `mysqldump --routines --events -u root -p --all-databases > D:\yyyymmdd.sql`
+`mysqldump --routines --events -uroot -p --all-databases > C:\01 newface\20240412.sql`
+
 * 특정 데이터베이스 백업(테이블만)  
 `mysqldump -u root -p 비밀번호 db_name > C:\newface\DB\backup\yyyymmdd.sql`
 * **중요!! 백업하려는 뷰에 오류가 있으면 오류가 발생된 뷰 앞까지만 백업이 실행됨**
