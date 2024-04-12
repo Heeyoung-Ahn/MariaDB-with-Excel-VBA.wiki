@@ -11,7 +11,6 @@
 `cd C:\Program Files\MariaDB 10.4\bin\`
 * 전체 데이터베이스 백업  
 `mysqldump --routines --events -u root -p 비밀번호 --all-databases > C:\newface\DB\backup\yyyymmdd.sql`  
-`mysqldump --routines --events -u root -p --all-databases > D:\yyyymmdd.sql`
 `mysqldump --routines --events -uroot -p --all-databases > C:\01 newface\20240412.sql`
 
 * 특정 데이터베이스 백업(테이블만)  
